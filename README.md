@@ -1,6 +1,6 @@
 # Java, Block by Block
 
-Private interview prep. Lessons are plain text in `content/`.
+Interview prep. Lessons are plain text in `content/`.
 
     npm install
     npm run dev
